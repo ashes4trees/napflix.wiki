@@ -19,7 +19,7 @@ Napflix is a sleep-themed clone of Netflix, an app that allows subscribers to se
 ### 4. Play Videos (3 days)
 * Upon hovering over a thumbnail, a short clip or trailer will autoplay within the browse screen. 
 * When users hit the play button, they will be redirected to a new page with a full-screen render of the video. 
-* The user will be able to pause, return to the browse page, adjust volume, and see the elapsed time/duration of the video. 
+* The user will be able to pause the video, return to the browse page, adjust volume, and see the elapsed time/duration of the video. 
 
 ### 5. MyList (2 days)
 * Each profile will have a distinct 'MyList,' allowing distinct users to save movies to watch later. 
@@ -29,3 +29,11 @@ Napflix is a sleep-themed clone of Netflix, an app that allows subscribers to se
 * Users will be able to search for movies by title. 
 
 ### 7. Production README (0.5 days)
+
+## Bonus
+
+### Liking/Disliking Movies
+* Users will be able to click 'thumbs up' or 'thumbs down' on a given movie. 
+
+### Save Progress
+* Offer users the option to pick up where they left off in a particular video. 
