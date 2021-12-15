@@ -9,24 +9,24 @@ Napflix is a sleep-themed clone of Netflix, an app that allows subscribers to se
 * If already signed in, users will be taken directly to the movie selection page. 
 * Once signed in, users will have the option to sign out. 
 * If a user enters invalid credentials, an error will be rendered within the sign-in page. 
-* Upon signing up or signing in, users will be able to create profiles and select avatars. 
 
-### 3. Browse by Category (2 days)
-* Upon sign in, users will be able to see available titles organized by genre.
-* Movies will be represented by poster thumbnails. 
-* When a user hovers over a given thumbnail, the component will expand to display additional information (e.g., movie length).
+### 3. Profiles (2 days)
+* Upon signing up or signing in, users will be able to create profiles and select avatars.
+* Profiles can be edited or deleted.
 
-### 4. Play Videos (3 days)
-* Upon hovering over a thumbnail, a short clip or trailer will autoplay within the browse screen. 
+### 4. Browse and Play Videos (4 days)
+* Upon sign in, users will be able to see available titles, represented by poster thumbnails, organized by genre.
+* When a user hovers over a given thumbnail, the component will expand to display additional information and autoplay a short clip.
 * When users hit the play button, they will be redirected to a new page with a full-screen render of the video. 
 * The user will be able to pause the video, return to the browse page, adjust volume, and see the elapsed time/duration of the video. 
 
 ### 5. MyList (2 days)
-* Each profile will have a distinct 'MyList,' allowing distinct users to save movies to watch later. 
+* Each profile will have a 'MyList,' allowing distinct users to save movies to watch later. 
 * Users will be able to add and delete movies from their list. 
 
 ### 6. Search (2 days)
 * Users will be able to search for movies by title. 
+* Available titles that match the search will be displayed on the page, with non-matching titles disappearing.
 
 ### 7. Production README (0.5 days)
 
