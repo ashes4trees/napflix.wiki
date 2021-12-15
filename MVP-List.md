@@ -11,7 +11,8 @@ Napflix is a sleep-themed clone of Netflix, an app that allows subscribers to se
 * If a user enters invalid credentials, an error will be rendered within the sign-in page. 
 
 ### 3. Profiles (2 days)
-* Upon signing up or signing in, users will be able to create profiles and select avatars. (CREATE)
+* Upon signing up or signing in, users will be able to see/select a profile to use. (READ)
+* Users will also have the option to create a profile and select an avatar. (CREATE)
 * Profiles can be edited or deleted. (UPDATE, DELETE)
 
 ### 4. Browse and Play Videos (4 days)
