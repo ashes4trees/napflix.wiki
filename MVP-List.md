@@ -23,7 +23,8 @@ Napflix is a sleep-themed clone of Netflix, an app that allows subscribers to se
 
 ### 5. MyList (2 days)
 * Each profile will have a 'MyList,' allowing distinct users to save movies to watch later. (READ)
-* Users will be able to add and delete movies from their list. (CREATE, DELETE)
+* Users will be able to add movies from the browse page. (CREATE)
+* Users will be able to remove movies from their list from either the browse or MyList pages. (DELETE)
 
 ### 6. Search (2 days)
 * Users will be able to search for movies by title. 
