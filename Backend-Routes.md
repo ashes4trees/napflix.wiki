@@ -34,3 +34,4 @@
 
 * `GET /api/movies/` - returns a list of available titles to be displayed
 * `GET /api/movies/:id` - plays the selected movie
+* `GET /api/movies/search` - custom search route using query string input by user
