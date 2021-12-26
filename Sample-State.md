@@ -1,3 +1,4 @@
+```js
 {
     entities: {
         users: {
@@ -61,3 +62,4 @@
         lists: ['This movie is already on your list.']
     }
 }
+```
