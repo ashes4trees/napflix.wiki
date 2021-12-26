@@ -7,7 +7,6 @@
 | ----------- | ----------- | -------          |
 | `id`        | integer     | not null, unique, primary key |
 | `email` | string | not null, indexed, unique |
-| `name` | string | not null |
 | `session_token` | string | not null, indexed, unique |
 | `password_digest` | string | not null |
 | `created_at` | datetime | not null |
@@ -51,7 +50,6 @@
 | `id` | integer | not null, primary key |
 | `title` | string | not null, indexed |
 | `year` | integer | not null |
-| `genre` | string | not null, indexed |
 | `summary` | text | not null |
 | `length` | integer | not null |
 | `rating` | string | not null |
@@ -60,6 +58,17 @@
 
 * index on `title`
 * index on `genre`
+
+### `genres`
+
+| column name | type | details |
+| ----------- | ---- | ------- |
+| `id` | integer | not null, primary key |
+| `name` | string | not null, indexed |
+| `movie_id` | integer | not null, indexed, foreign key |
+
+* index on `[:movie_id, :name], unique: true` 
+* movie_id references `movies`
 
 ## Bonuses
 
