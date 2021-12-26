@@ -37,21 +37,23 @@
                 id: 49,
                 title: 'Doctor Sleep',
                 year: 2019,
-                summary: ,
-                length: ,
+                summary: 'Struggling with alcoholism, Dan Torrance remains traumatized by the sinister events that occurred at the Overlook Hotel when he was a child.',
+                length: 152,
                 rating: 'R'
             },
-            22: {
-                id: 22,
-                profileId: 1,
-                movieId: 103
+            103: {
+                id: 103,
+                title: 'While You Were Sleeping',
+                year: 1995,
+                summary: 'Lonely transit worker Lucy Eleanor Moderatz pulls her longtime crush, Peter, from the path of an oncoming train.',
+                length: 103,
+                rating: 'PG'
             }
         },
         
-        
     ui: {
         loading: false,
-        modal: "signup" 
+        autoplay: true 
     },
     session: {
         currentUserId: 36,
