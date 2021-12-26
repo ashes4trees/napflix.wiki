@@ -53,24 +53,21 @@
 | `summary` | text | not null |
 | `length` | integer | not null |
 | `rating` | string | not null |
+| `genre_id` | integer | not null, indexed, foreign key |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
 * index on `title`
-* index on `genre`
+* index on `[:genre_id, :id], unique: true`
 
 ### `genres`
 
 | column name | type | details |
 | ----------- | ---- | ------- |
 | `id` | integer | not null, primary key |
-| `name` | string | not null, indexed |
-| `movie_id` | integer | not null, indexed, foreign key |
+| `genre` | string | not null, indexed |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
-
-* index on `[:movie_id, :name], unique: true` 
-* movie_id references `movies`
 
 ## Bonuses
 
