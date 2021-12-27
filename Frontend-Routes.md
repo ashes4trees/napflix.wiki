@@ -23,18 +23,18 @@ The NavHeader and its child components will not be rendered until a user signs i
 
 ## If logged in:
 
-    * `/`
-        * Redirects to `/browse`
-    * `/browse`
-        * `FeaturedMovie`
+* `/`
+    * Redirects to `/browse`
+* `/browse`
+    * `FeaturedMovie`
         * `GenreList`
-            * `MovieListItem`
-    * `/my-list`
-        * `MovieListItem` 
-    * `/search
         * `MovieListItem`
-    * `/watch/:movieId`
-        * `VideoControls`
+* `/my-list`
+    * `MovieListItem` 
+* `/search`
+    * `MovieListItem`
+* `/watch/:movieId`
+    * `VideoControls`
         
 ## Modals:
 
