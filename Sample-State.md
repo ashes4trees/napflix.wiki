@@ -4,8 +4,7 @@
         users: {
             36: {
                 id: 36,
-                email: 'jenniferlawrence@gmail.com',
-                profileIds: [1, 2]
+                email: 'jenniferlawrence@gmail.com'
             }
         },
         profiles: {
@@ -60,8 +59,7 @@
         currentProfileId: 1
     },
     errors: {
-        login: ['Incorrect username or password'],
-        lists: ['This movie is already on your list.']
+        login: ['Incorrect username or password']
     }
 }
 ```
