@@ -53,21 +53,32 @@
 | `summary` | text | not null |
 | `length` | integer | not null |
 | `rating` | string | not null |
-| `genre_id` | integer | not null, indexed, foreign key |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
 * index on `title`
-* index on `[:genre_id, :id], unique: true`
+
 
 ### `genres`
 
 | column name | type | details |
 | ----------- | ---- | ------- |
 | `id` | integer | not null, primary key |
-| `genre` | string | not null, indexed |
+| `genre` | string | not null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
+
+### `categories`
+
+| column name | type | details |
+| ----------- | ---- | ------- |
+| `id` | integer | not null, primary key |
+| `genre_id` | integer | not null, indexed, foreign key |
+| `movie_id` | integer | not null, indexed, foreign key |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
+
+* index on `[:movie_id, :genre_id], unique: true`
 
 ## Bonuses
 
