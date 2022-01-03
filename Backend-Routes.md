@@ -22,12 +22,11 @@
 * `GET /api/users/:id/profiles` - returns the current user's profiles
 * `POST /api/users/:id/profiles` - creates a new profile, adding that profile to the user's page
 * `PATCH /api/profiles/:profile_id` - edit profile information
-* `GET /api/profiles/:profile_id` - returns a given profile's information
+* `GET /api/profiles/:profile_id` - returns a given profile's information, including their mylist items
 * `DELETE /api/profiles/:profile_id` - delete a particular profile
 
 ### `mylist`
 
-* `GET /api/lists/:list_id` - show a given mylist
 * `POST /api/lists/` - add a movie to a mylist
 * `DELETE /api/lists/:list_id` - remove a movie from a mylist
 
